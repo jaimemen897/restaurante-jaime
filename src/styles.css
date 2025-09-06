@@ -1,1 +1,43 @@
 /* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+:root {
+  --brand-gold: #D4AF37;
+  --brand-dark: #1a1a1a;
+  --brand-gray: #2d2d2d;
+}
+
+.bg-brand-gold {
+  background-color: var(--brand-gold);
+}
+
+.text-brand-gold {
+  color: var(--brand-gold);
+}
+
+.bg-brand-dark {
+  background-color: var(--brand-dark);
+}
+
+.bg-brand-gray {
+  background-color: var(--brand-gray);
+}
+
+.border-brand-gold {
+  border-color: var(--brand-gold);
+}
+
+.hover\:bg-brand-gold:hover {
+  background-color: var(--brand-gold);
+}
+
+.hover\:text-brand-gold:hover {
+  color: var(--brand-gold);
+}
+
+.focus\:border-brand-gold:focus {
+  border-color: var(--brand-gold);
+}
